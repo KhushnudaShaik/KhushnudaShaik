@@ -22,7 +22,7 @@
 - 🔵 [Bluetooth-Based AC Load Switching System] (https://github.com/KhushnudaShaik/Bluetooth-AC-Load-Control-ESP32)
 - 🔌 [ESP32 Bluetooth 4-Channel Relay Control](https://github.com/KhushnudaShaik/ESP32-Bluetooth-4Channel-Relay-Control) — Wireless multi-device switching via Bluetooth Classic
 - 🎙️ [ESP32 Live Voice Transfer Using I2S](https://github.com/KhushnudaShaik/ESP32-Live-Voice-Transfer) — Real-time voice capture and playback using ESP32, INMP441 I2S microphone, and MAX98357A audio amplifier.
-- - 🔊 [ESP32-Based MP3 Audio Player](https://github.com/KhushnudaShaik/ESP32-MP3-Audio-Player) — Developed an MP3 audio playback system using ESP32, MicroSD card storage, and MAX98357A I2S amplifier, featuring SPI communication, MP3 decoding, and automatic track repeat.
+- 🔊 [ESP32-Based MP3 Audio Player](https://github.com/KhushnudaShaik/ESP32-MP3-Audio-Player) — Developed an MP3 audio playback system using ESP32, MicroSD card storage, and MAX98357A I2S amplifier, featuring SPI communication, MP3 decoding, and automatic track repeat.
 ---
 
 ### 📫 Reach me
